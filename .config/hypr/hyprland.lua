@@ -194,7 +194,7 @@ hl.window_rule({ name = "discord", match = { title = "Discord" }, tile = true, w
 -- 3. Gaming Optimizations
 hl.window_rule({
 	name = "wow-main",
-	match = { class = "^steam_app_0$", title = "^World of Warcraft$" },
+	match = { class = "^(steam_app_0|wow\\.exe)$", title = "^World of Warcraft$" },
 	workspace = "4",
 	fullscreen = true,
 	tile = false,
