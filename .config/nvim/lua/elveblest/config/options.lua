@@ -48,6 +48,8 @@ vim.opt.foldmethod = "expr"
 vim.opt.foldexpr = "v:lua.vim.treesitter.foldexpr()"
 vim.opt.foldlevel = 99
 
+vim.opt.messagesopt:append("timeout:5000")
+
 require("vim._core.ui2").enable({
 	msg = {
 		target = "msg",
@@ -80,7 +82,7 @@ require("vim._core.ui2").enable({
 			wildlist = "cmd",
 			confirm = "cmd",
 		},
-		msg = { height = 0.3, timeout = 5000 },
+		msg = { height = 0.3 },
 		pager = { height = 0.5 },
 	},
 })
